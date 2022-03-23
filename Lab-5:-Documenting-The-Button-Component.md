@@ -68,7 +68,7 @@ the contents and usage of your component. Also, each method and binding can be p
 **Bonus level**
 Try to add a size property to the `ButtonComponent` own your own. It needs to be added to the component, template and styles. Hint: you can make use of types to let Storybook automagically generate the controls!
 
-**Finished ahead of time?** Feel free to play around with the docs a bit. There's many cool features to explore! :)  For example, refer to [MDX](https://storybook.js.org/docs/react/writing-docs/mdx) and [Doc Blocks](https://storybook.js.org/docs/react/writing-docs/doc-blocks)
+**Finished ahead of time?** Feel free to play around with the docs a bit. There's many cool features to explore! :)  For example, refer to [MDX](https://storybook.js.org/docs/angular/writing-docs/mdx) and [Doc Blocks](https://storybook.js.org/docs/angular/writing-docs/doc-block-argstable)
 
 ## Self-check
 
